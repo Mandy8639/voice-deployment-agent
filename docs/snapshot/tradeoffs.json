@@ -1,0 +1,4058 @@
+[
+  {
+    "asset_id": "RN-SU-01",
+    "name": "order status lookup \u2014 capability note",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.05,
+        "latency_ms_p95": 60,
+        "accuracy_pct": 78,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.07,
+        "latency_ms_p95": 48,
+        "accuracy_pct": 81,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.11,
+        "latency_ms_p95": 36,
+        "accuracy_pct": 83,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SU-02",
+    "name": "returns and refunds \u2014 capability note",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.09,
+        "latency_ms_p95": 97,
+        "accuracy_pct": 85,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 78,
+        "accuracy_pct": 88,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.2,
+        "latency_ms_p95": 58,
+        "accuracy_pct": 90,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SU-03",
+    "name": "warranty claim intake \u2014 capability note",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 134,
+        "accuracy_pct": 92,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.18,
+        "latency_ms_p95": 107,
+        "accuracy_pct": 95,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 80,
+        "accuracy_pct": 97,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SU-04",
+    "name": "damaged item report \u2014 capability note",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.17,
+        "latency_ms_p95": 171,
+        "accuracy_pct": 81,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.24,
+        "latency_ms_p95": 137,
+        "accuracy_pct": 84,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 103,
+        "accuracy_pct": 86,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SU-05",
+    "name": "payment question handling \u2014 capability note",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.21,
+        "latency_ms_p95": 208,
+        "accuracy_pct": 88,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 166,
+        "accuracy_pct": 91,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 125,
+        "accuracy_pct": 93,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SU-06",
+    "name": "order cancellation \u2014 capability note",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.25,
+        "latency_ms_p95": 245,
+        "accuracy_pct": 95,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.35,
+        "latency_ms_p95": 196,
+        "accuracy_pct": 98,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.55,
+        "latency_ms_p95": 147,
+        "accuracy_pct": 99,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SU-07",
+    "name": "delivery delay complaint \u2014 capability note",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "reuse",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 282,
+        "accuracy_pct": 84,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.41,
+        "latency_ms_p95": 226,
+        "accuracy_pct": 87,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.64,
+        "latency_ms_p95": 169,
+        "accuracy_pct": 89,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SU-08",
+    "name": "replacement item request \u2014 capability note",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "reuse",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.33,
+        "latency_ms_p95": 319,
+        "accuracy_pct": 91,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 255,
+        "accuracy_pct": 94,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.73,
+        "latency_ms_p95": 191,
+        "accuracy_pct": 96,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SU-09",
+    "name": "product fault report \u2014 capability note",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 356,
+        "accuracy_pct": 80,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.52,
+        "latency_ms_p95": 285,
+        "accuracy_pct": 83,
+        "within_budget": false
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.81,
+        "latency_ms_p95": 214,
+        "accuracy_pct": 85,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SU-10",
+    "name": "refund status check \u2014 capability note",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.05,
+        "latency_ms_p95": 393,
+        "accuracy_pct": 87,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.07,
+        "latency_ms_p95": 314,
+        "accuracy_pct": 90,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.11,
+        "latency_ms_p95": 236,
+        "accuracy_pct": 92,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-SU-01",
+    "name": "order status daily summary",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.09,
+        "latency_ms_p95": 430,
+        "accuracy_pct": 94,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 344,
+        "accuracy_pct": 97,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.2,
+        "latency_ms_p95": 258,
+        "accuracy_pct": 99,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-SU-02",
+    "name": "returns daily summary",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 467,
+        "accuracy_pct": 83,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.18,
+        "latency_ms_p95": 374,
+        "accuracy_pct": 86,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 280,
+        "accuracy_pct": 88,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-SU-03",
+    "name": "warranty daily summary",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.17,
+        "latency_ms_p95": 504,
+        "accuracy_pct": 90,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.24,
+        "latency_ms_p95": 403,
+        "accuracy_pct": 93,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 302,
+        "accuracy_pct": 95,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-SU-04",
+    "name": "payment queries daily summary",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.21,
+        "latency_ms_p95": 541,
+        "accuracy_pct": 79,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 433,
+        "accuracy_pct": 82,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 325,
+        "accuracy_pct": 84,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-SU-05",
+    "name": "cancellations daily summary",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "reuse",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.25,
+        "latency_ms_p95": 578,
+        "accuracy_pct": 86,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.35,
+        "latency_ms_p95": 462,
+        "accuracy_pct": 89,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.55,
+        "latency_ms_p95": 347,
+        "accuracy_pct": 91,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-SU-06",
+    "name": "refunds daily summary",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "reuse",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 615,
+        "accuracy_pct": 93,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.41,
+        "latency_ms_p95": 492,
+        "accuracy_pct": 96,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.64,
+        "latency_ms_p95": 369,
+        "accuracy_pct": 98,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-SU-07",
+    "name": "complaints daily summary",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.33,
+        "latency_ms_p95": 652,
+        "accuracy_pct": 82,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 522,
+        "accuracy_pct": 85,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.73,
+        "latency_ms_p95": 391,
+        "accuracy_pct": 87,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-SU-01",
+    "name": "Order status that survives peak",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 689,
+        "accuracy_pct": 89,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.52,
+        "latency_ms_p95": 551,
+        "accuracy_pct": 92,
+        "within_budget": false
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.81,
+        "latency_ms_p95": 413,
+        "accuracy_pct": 94,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-SU-02",
+    "name": "Returns without the bottleneck",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.05,
+        "latency_ms_p95": 726,
+        "accuracy_pct": 78,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.07,
+        "latency_ms_p95": 581,
+        "accuracy_pct": 81,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.11,
+        "latency_ms_p95": 436,
+        "accuracy_pct": 83,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-SU-03",
+    "name": "Warranty triage with sparse data",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.09,
+        "latency_ms_p95": 763,
+        "accuracy_pct": 85,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 610,
+        "accuracy_pct": 88,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.2,
+        "latency_ms_p95": 458,
+        "accuracy_pct": 90,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-SU-04",
+    "name": "Refunds: early warning signals",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 800,
+        "accuracy_pct": 92,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.18,
+        "latency_ms_p95": 640,
+        "accuracy_pct": 95,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 480,
+        "accuracy_pct": 97,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-SU-05",
+    "name": "Cancellations customers trust",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.17,
+        "latency_ms_p95": 837,
+        "accuracy_pct": 81,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.24,
+        "latency_ms_p95": 670,
+        "accuracy_pct": 84,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 502,
+        "accuracy_pct": 86,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "CS-SU-01",
+    "name": "order_status.py",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "reuse",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.21,
+        "latency_ms_p95": 874,
+        "accuracy_pct": 88,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 699,
+        "accuracy_pct": 91,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 524,
+        "accuracy_pct": 93,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "CS-SU-02",
+    "name": "returns_flow.py",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "reuse",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.25,
+        "latency_ms_p95": 71,
+        "accuracy_pct": 95,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.35,
+        "latency_ms_p95": 57,
+        "accuracy_pct": 98,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.55,
+        "latency_ms_p95": 43,
+        "accuracy_pct": 99,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "CS-SU-03",
+    "name": "warranty.py",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 108,
+        "accuracy_pct": 84,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.41,
+        "latency_ms_p95": 86,
+        "accuracy_pct": 87,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.64,
+        "latency_ms_p95": 65,
+        "accuracy_pct": 89,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "CS-SU-04",
+    "name": "refund_check.py",
+    "domain": "support",
+    "domain_label": "Support & Service",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.33,
+        "latency_ms_p95": 145,
+        "accuracy_pct": 91,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 116,
+        "accuracy_pct": 94,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.73,
+        "latency_ms_p95": 87,
+        "accuracy_pct": 96,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SA-01",
+    "name": "product advice calls \u2014 capability note",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 182,
+        "accuracy_pct": 80,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.52,
+        "latency_ms_p95": 146,
+        "accuracy_pct": 83,
+        "within_budget": false
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.81,
+        "latency_ms_p95": 109,
+        "accuracy_pct": 85,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SA-02",
+    "name": "design consultation booking \u2014 capability note",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.05,
+        "latency_ms_p95": 219,
+        "accuracy_pct": 87,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.07,
+        "latency_ms_p95": 175,
+        "accuracy_pct": 90,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.11,
+        "latency_ms_p95": 131,
+        "accuracy_pct": 92,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SA-03",
+    "name": "gift card balance check \u2014 capability note",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.09,
+        "latency_ms_p95": 256,
+        "accuracy_pct": 94,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 205,
+        "accuracy_pct": 97,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.2,
+        "latency_ms_p95": 154,
+        "accuracy_pct": 99,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SA-04",
+    "name": "bulk order enquiry \u2014 capability note",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 293,
+        "accuracy_pct": 83,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.18,
+        "latency_ms_p95": 234,
+        "accuracy_pct": 86,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 176,
+        "accuracy_pct": 88,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SA-05",
+    "name": "price match request \u2014 capability note",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.17,
+        "latency_ms_p95": 330,
+        "accuracy_pct": 90,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.24,
+        "latency_ms_p95": 264,
+        "accuracy_pct": 93,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 198,
+        "accuracy_pct": 95,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SA-06",
+    "name": "product stock check \u2014 capability note",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "reuse",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.21,
+        "latency_ms_p95": 367,
+        "accuracy_pct": 79,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 294,
+        "accuracy_pct": 82,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 220,
+        "accuracy_pct": 84,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SA-07",
+    "name": "new collection preview \u2014 capability note",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.25,
+        "latency_ms_p95": 404,
+        "accuracy_pct": 86,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.35,
+        "latency_ms_p95": 323,
+        "accuracy_pct": 89,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.55,
+        "latency_ms_p95": 242,
+        "accuracy_pct": 91,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SA-08",
+    "name": "store event registration \u2014 capability note",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 441,
+        "accuracy_pct": 93,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.41,
+        "latency_ms_p95": 353,
+        "accuracy_pct": 96,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.64,
+        "latency_ms_p95": 265,
+        "accuracy_pct": 98,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SA-09",
+    "name": "trade program enquiry \u2014 capability note",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.33,
+        "latency_ms_p95": 478,
+        "accuracy_pct": 82,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 382,
+        "accuracy_pct": 85,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.73,
+        "latency_ms_p95": 287,
+        "accuracy_pct": 87,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-SA-10",
+    "name": "personal shopper booking \u2014 capability note",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 515,
+        "accuracy_pct": 89,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.52,
+        "latency_ms_p95": 412,
+        "accuracy_pct": 92,
+        "within_budget": false
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.81,
+        "latency_ms_p95": 309,
+        "accuracy_pct": 94,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-SA-01",
+    "name": "product guidance daily summary",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.05,
+        "latency_ms_p95": 552,
+        "accuracy_pct": 78,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.07,
+        "latency_ms_p95": 442,
+        "accuracy_pct": 81,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.11,
+        "latency_ms_p95": 331,
+        "accuracy_pct": 83,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-SA-02",
+    "name": "consultations daily summary",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.09,
+        "latency_ms_p95": 589,
+        "accuracy_pct": 85,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 471,
+        "accuracy_pct": 88,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.2,
+        "latency_ms_p95": 353,
+        "accuracy_pct": 90,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-SA-03",
+    "name": "gift cards daily summary",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 626,
+        "accuracy_pct": 92,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.18,
+        "latency_ms_p95": 501,
+        "accuracy_pct": 95,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 376,
+        "accuracy_pct": 97,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-SA-04",
+    "name": "bulk orders daily summary",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.17,
+        "latency_ms_p95": 663,
+        "accuracy_pct": 81,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.24,
+        "latency_ms_p95": 530,
+        "accuracy_pct": 84,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 398,
+        "accuracy_pct": 86,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-SA-05",
+    "name": "price matches daily summary",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.21,
+        "latency_ms_p95": 700,
+        "accuracy_pct": 88,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 560,
+        "accuracy_pct": 91,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 420,
+        "accuracy_pct": 93,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-SA-06",
+    "name": "availability daily summary",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.25,
+        "latency_ms_p95": 737,
+        "accuracy_pct": 95,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.35,
+        "latency_ms_p95": 590,
+        "accuracy_pct": 98,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.55,
+        "latency_ms_p95": 442,
+        "accuracy_pct": 99,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-SA-07",
+    "name": "events daily summary",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 774,
+        "accuracy_pct": 84,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.41,
+        "latency_ms_p95": 619,
+        "accuracy_pct": 87,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.64,
+        "latency_ms_p95": 464,
+        "accuracy_pct": 89,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-SA-01",
+    "name": "Product guidance at scale",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.33,
+        "latency_ms_p95": 811,
+        "accuracy_pct": 91,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 649,
+        "accuracy_pct": 94,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.73,
+        "latency_ms_p95": 487,
+        "accuracy_pct": 96,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-SA-02",
+    "name": "Consultations without the bottleneck",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 848,
+        "accuracy_pct": 80,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.52,
+        "latency_ms_p95": 678,
+        "accuracy_pct": 83,
+        "within_budget": false
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.81,
+        "latency_ms_p95": 509,
+        "accuracy_pct": 85,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-SA-03",
+    "name": "Gift cards that stay in balance",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.05,
+        "latency_ms_p95": 885,
+        "accuracy_pct": 87,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.07,
+        "latency_ms_p95": 708,
+        "accuracy_pct": 90,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.11,
+        "latency_ms_p95": 531,
+        "accuracy_pct": 92,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-SA-04",
+    "name": "Bulk orders: early warning signals",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.09,
+        "latency_ms_p95": 82,
+        "accuracy_pct": 94,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 66,
+        "accuracy_pct": 97,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.2,
+        "latency_ms_p95": 49,
+        "accuracy_pct": 99,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-SA-05",
+    "name": "Availability with sparse data",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 119,
+        "accuracy_pct": 83,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.18,
+        "latency_ms_p95": 95,
+        "accuracy_pct": 86,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 71,
+        "accuracy_pct": 88,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "CS-SA-01",
+    "name": "product_guide.py",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.17,
+        "latency_ms_p95": 156,
+        "accuracy_pct": 90,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.24,
+        "latency_ms_p95": 125,
+        "accuracy_pct": 93,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 94,
+        "accuracy_pct": 95,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "CS-SA-02",
+    "name": "booking.py",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.21,
+        "latency_ms_p95": 193,
+        "accuracy_pct": 79,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 154,
+        "accuracy_pct": 82,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 116,
+        "accuracy_pct": 84,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "CS-SA-03",
+    "name": "gift_card.py",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.25,
+        "latency_ms_p95": 230,
+        "accuracy_pct": 86,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.35,
+        "latency_ms_p95": 184,
+        "accuracy_pct": 89,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.55,
+        "latency_ms_p95": 138,
+        "accuracy_pct": 91,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "CS-SA-04",
+    "name": "availability.py",
+    "domain": "sales",
+    "domain_label": "Sales & Consultations",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 267,
+        "accuracy_pct": 93,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.41,
+        "latency_ms_p95": 214,
+        "accuracy_pct": 96,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.64,
+        "latency_ms_p95": 160,
+        "accuracy_pct": 98,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-DE-01",
+    "name": "shipment scheduling \u2014 capability note",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.33,
+        "latency_ms_p95": 304,
+        "accuracy_pct": 82,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 243,
+        "accuracy_pct": 85,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.73,
+        "latency_ms_p95": 182,
+        "accuracy_pct": 87,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-DE-02",
+    "name": "delivery tracking \u2014 capability note",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "reuse",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 341,
+        "accuracy_pct": 89,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.52,
+        "latency_ms_p95": 273,
+        "accuracy_pct": 92,
+        "within_budget": false
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.81,
+        "latency_ms_p95": 205,
+        "accuracy_pct": 94,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-DE-03",
+    "name": "installation booking \u2014 capability note",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.05,
+        "latency_ms_p95": 378,
+        "accuracy_pct": 78,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.07,
+        "latency_ms_p95": 302,
+        "accuracy_pct": 81,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.11,
+        "latency_ms_p95": 227,
+        "accuracy_pct": 83,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-DE-04",
+    "name": "address change request \u2014 capability note",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.09,
+        "latency_ms_p95": 415,
+        "accuracy_pct": 85,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 332,
+        "accuracy_pct": 88,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.2,
+        "latency_ms_p95": 249,
+        "accuracy_pct": 90,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-DE-05",
+    "name": "delivery window change \u2014 capability note",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 452,
+        "accuracy_pct": 92,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.18,
+        "latency_ms_p95": 362,
+        "accuracy_pct": 95,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 271,
+        "accuracy_pct": 97,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-DE-06",
+    "name": "missed delivery rebooking \u2014 capability note",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.17,
+        "latency_ms_p95": 489,
+        "accuracy_pct": 81,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.24,
+        "latency_ms_p95": 391,
+        "accuracy_pct": 84,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 293,
+        "accuracy_pct": 86,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-DE-07",
+    "name": "white-glove service enquiry \u2014 capability note",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.21,
+        "latency_ms_p95": 526,
+        "accuracy_pct": 88,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 421,
+        "accuracy_pct": 91,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 316,
+        "accuracy_pct": 93,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-DE-08",
+    "name": "pickup scheduling \u2014 capability note",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.25,
+        "latency_ms_p95": 563,
+        "accuracy_pct": 95,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.35,
+        "latency_ms_p95": 450,
+        "accuracy_pct": 98,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.55,
+        "latency_ms_p95": 338,
+        "accuracy_pct": 99,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-DE-09",
+    "name": "delivery exception handling \u2014 capability note",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 600,
+        "accuracy_pct": 84,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.41,
+        "latency_ms_p95": 480,
+        "accuracy_pct": 87,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.64,
+        "latency_ms_p95": 360,
+        "accuracy_pct": 89,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-DE-10",
+    "name": "assembly service booking \u2014 capability note",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "reuse",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.33,
+        "latency_ms_p95": 637,
+        "accuracy_pct": 91,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 510,
+        "accuracy_pct": 94,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.73,
+        "latency_ms_p95": 382,
+        "accuracy_pct": 96,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-DE-01",
+    "name": "deliveries daily summary",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "reuse",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 674,
+        "accuracy_pct": 80,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.52,
+        "latency_ms_p95": 539,
+        "accuracy_pct": 83,
+        "within_budget": false
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.81,
+        "latency_ms_p95": 404,
+        "accuracy_pct": 85,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-DE-02",
+    "name": "tracking daily summary",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.05,
+        "latency_ms_p95": 711,
+        "accuracy_pct": 87,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.07,
+        "latency_ms_p95": 569,
+        "accuracy_pct": 90,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.11,
+        "latency_ms_p95": 427,
+        "accuracy_pct": 92,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-DE-03",
+    "name": "installations daily summary",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.09,
+        "latency_ms_p95": 748,
+        "accuracy_pct": 94,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 598,
+        "accuracy_pct": 97,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.2,
+        "latency_ms_p95": 449,
+        "accuracy_pct": 99,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-DE-04",
+    "name": "pickups daily summary",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 785,
+        "accuracy_pct": 83,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.18,
+        "latency_ms_p95": 628,
+        "accuracy_pct": 86,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 471,
+        "accuracy_pct": 88,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-DE-05",
+    "name": "exceptions daily summary",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.17,
+        "latency_ms_p95": 822,
+        "accuracy_pct": 90,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.24,
+        "latency_ms_p95": 658,
+        "accuracy_pct": 93,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 493,
+        "accuracy_pct": 95,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-DE-06",
+    "name": "rebookings daily summary",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.21,
+        "latency_ms_p95": 859,
+        "accuracy_pct": 79,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 687,
+        "accuracy_pct": 82,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 515,
+        "accuracy_pct": 84,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-DE-07",
+    "name": "windows daily summary",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.25,
+        "latency_ms_p95": 896,
+        "accuracy_pct": 86,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.35,
+        "latency_ms_p95": 717,
+        "accuracy_pct": 89,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.55,
+        "latency_ms_p95": 538,
+        "accuracy_pct": 91,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-DE-01",
+    "name": "Deliveries that hold",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "reuse",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 93,
+        "accuracy_pct": 93,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.41,
+        "latency_ms_p95": 74,
+        "accuracy_pct": 96,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.64,
+        "latency_ms_p95": 56,
+        "accuracy_pct": 98,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-DE-02",
+    "name": "Tracking that routes itself",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "reuse",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.33,
+        "latency_ms_p95": 130,
+        "accuracy_pct": 82,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 104,
+        "accuracy_pct": 85,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.73,
+        "latency_ms_p95": 78,
+        "accuracy_pct": 87,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-DE-03",
+    "name": "Installations without the bottleneck",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 167,
+        "accuracy_pct": 89,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.52,
+        "latency_ms_p95": 134,
+        "accuracy_pct": 92,
+        "within_budget": false
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.81,
+        "latency_ms_p95": 100,
+        "accuracy_pct": 94,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-DE-04",
+    "name": "Exceptions: early warning signals",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.05,
+        "latency_ms_p95": 204,
+        "accuracy_pct": 78,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.07,
+        "latency_ms_p95": 163,
+        "accuracy_pct": 81,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.11,
+        "latency_ms_p95": 122,
+        "accuracy_pct": 83,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-DE-05",
+    "name": "Windows customers trust",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.09,
+        "latency_ms_p95": 241,
+        "accuracy_pct": 85,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 193,
+        "accuracy_pct": 88,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.2,
+        "latency_ms_p95": 145,
+        "accuracy_pct": 90,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "CS-DE-01",
+    "name": "schedule_delivery.py",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 278,
+        "accuracy_pct": 92,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.18,
+        "latency_ms_p95": 222,
+        "accuracy_pct": 95,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 167,
+        "accuracy_pct": 97,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "CS-DE-02",
+    "name": "track_delivery.py",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.17,
+        "latency_ms_p95": 315,
+        "accuracy_pct": 81,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.24,
+        "latency_ms_p95": 252,
+        "accuracy_pct": 84,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 189,
+        "accuracy_pct": 86,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "CS-DE-03",
+    "name": "install_book.py",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.21,
+        "latency_ms_p95": 352,
+        "accuracy_pct": 88,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 282,
+        "accuracy_pct": 91,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 211,
+        "accuracy_pct": 93,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "CS-DE-04",
+    "name": "pickup.py",
+    "domain": "delivery",
+    "domain_label": "Delivery & Installation",
+    "gold_decision": "reuse",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.25,
+        "latency_ms_p95": 389,
+        "accuracy_pct": 95,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.35,
+        "latency_ms_p95": 311,
+        "accuracy_pct": 98,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.55,
+        "latency_ms_p95": 233,
+        "accuracy_pct": 99,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-AC-01",
+    "name": "loyalty points balance \u2014 capability note",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "reuse",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 426,
+        "accuracy_pct": 84,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.41,
+        "latency_ms_p95": 341,
+        "accuracy_pct": 87,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.64,
+        "latency_ms_p95": 256,
+        "accuracy_pct": 89,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-AC-02",
+    "name": "account details update \u2014 capability note",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.33,
+        "latency_ms_p95": 463,
+        "accuracy_pct": 91,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 370,
+        "accuracy_pct": 94,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.73,
+        "latency_ms_p95": 278,
+        "accuracy_pct": 96,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-AC-03",
+    "name": "subscription management \u2014 capability note",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 500,
+        "accuracy_pct": 80,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.52,
+        "latency_ms_p95": 400,
+        "accuracy_pct": 83,
+        "within_budget": false
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.81,
+        "latency_ms_p95": 300,
+        "accuracy_pct": 85,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-AC-04",
+    "name": "store credit balance \u2014 capability note",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.05,
+        "latency_ms_p95": 537,
+        "accuracy_pct": 87,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.07,
+        "latency_ms_p95": 430,
+        "accuracy_pct": 90,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.11,
+        "latency_ms_p95": 322,
+        "accuracy_pct": 92,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-AC-05",
+    "name": "password reset help \u2014 capability note",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.09,
+        "latency_ms_p95": 574,
+        "accuracy_pct": 94,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 459,
+        "accuracy_pct": 97,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.2,
+        "latency_ms_p95": 344,
+        "accuracy_pct": 99,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-AC-06",
+    "name": "communication preferences \u2014 capability note",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 611,
+        "accuracy_pct": 83,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.18,
+        "latency_ms_p95": 489,
+        "accuracy_pct": 86,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 367,
+        "accuracy_pct": 88,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-AC-07",
+    "name": "order history lookup \u2014 capability note",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.17,
+        "latency_ms_p95": 648,
+        "accuracy_pct": 90,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.24,
+        "latency_ms_p95": 518,
+        "accuracy_pct": 93,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 389,
+        "accuracy_pct": 95,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-AC-08",
+    "name": "loyalty tier enquiry \u2014 capability note",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "reuse",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.21,
+        "latency_ms_p95": 685,
+        "accuracy_pct": 79,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 548,
+        "accuracy_pct": 82,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 411,
+        "accuracy_pct": 84,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-AC-09",
+    "name": "email address change \u2014 capability note",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "reuse",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.25,
+        "latency_ms_p95": 722,
+        "accuracy_pct": 86,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.35,
+        "latency_ms_p95": 578,
+        "accuracy_pct": 89,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.55,
+        "latency_ms_p95": 433,
+        "accuracy_pct": 91,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "RN-AC-10",
+    "name": "marketing opt-out request \u2014 capability note",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 759,
+        "accuracy_pct": 93,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.41,
+        "latency_ms_p95": 607,
+        "accuracy_pct": 96,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.64,
+        "latency_ms_p95": 455,
+        "accuracy_pct": 98,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-AC-01",
+    "name": "rewards daily summary",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.33,
+        "latency_ms_p95": 796,
+        "accuracy_pct": 82,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 637,
+        "accuracy_pct": 85,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.73,
+        "latency_ms_p95": 478,
+        "accuracy_pct": 87,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-AC-02",
+    "name": "account updates daily summary",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 833,
+        "accuracy_pct": 89,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.52,
+        "latency_ms_p95": 666,
+        "accuracy_pct": 92,
+        "within_budget": false
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.81,
+        "latency_ms_p95": 500,
+        "accuracy_pct": 94,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-AC-03",
+    "name": "subscriptions daily summary",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.05,
+        "latency_ms_p95": 870,
+        "accuracy_pct": 78,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.07,
+        "latency_ms_p95": 696,
+        "accuracy_pct": 81,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.11,
+        "latency_ms_p95": 522,
+        "accuracy_pct": 83,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-AC-04",
+    "name": "credit daily summary",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.09,
+        "latency_ms_p95": 67,
+        "accuracy_pct": 85,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 54,
+        "accuracy_pct": 88,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.2,
+        "latency_ms_p95": 40,
+        "accuracy_pct": 90,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-AC-05",
+    "name": "password resets daily summary",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 104,
+        "accuracy_pct": 92,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.18,
+        "latency_ms_p95": 83,
+        "accuracy_pct": 95,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 62,
+        "accuracy_pct": 97,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-AC-06",
+    "name": "preferences daily summary",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.17,
+        "latency_ms_p95": 141,
+        "accuracy_pct": 81,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.24,
+        "latency_ms_p95": 113,
+        "accuracy_pct": 84,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 85,
+        "accuracy_pct": 86,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "SH-AC-07",
+    "name": "tiers daily summary",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "reuse",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.21,
+        "latency_ms_p95": 178,
+        "accuracy_pct": 88,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 142,
+        "accuracy_pct": 91,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 107,
+        "accuracy_pct": 93,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-AC-01",
+    "name": "Rewards and retention",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.25,
+        "latency_ms_p95": 215,
+        "accuracy_pct": 95,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.35,
+        "latency_ms_p95": 172,
+        "accuracy_pct": 98,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.55,
+        "latency_ms_p95": 129,
+        "accuracy_pct": 99,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-AC-02",
+    "name": "Subscriptions that stay in sync",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 252,
+        "accuracy_pct": 84,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.41,
+        "latency_ms_p95": 202,
+        "accuracy_pct": 87,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.64,
+        "latency_ms_p95": 151,
+        "accuracy_pct": 89,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-AC-03",
+    "name": "Credit balances that stick",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.33,
+        "latency_ms_p95": 289,
+        "accuracy_pct": 91,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 231,
+        "accuracy_pct": 94,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.73,
+        "latency_ms_p95": 173,
+        "accuracy_pct": 96,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-AC-04",
+    "name": "Tiers: early warning signals",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 326,
+        "accuracy_pct": 80,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.52,
+        "latency_ms_p95": 261,
+        "accuracy_pct": 83,
+        "within_budget": false
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.81,
+        "latency_ms_p95": 196,
+        "accuracy_pct": 85,
+        "within_budget": false
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "MN-AC-05",
+    "name": "Preferences under control",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.05,
+        "latency_ms_p95": 363,
+        "accuracy_pct": 87,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.07,
+        "latency_ms_p95": 290,
+        "accuracy_pct": 90,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.11,
+        "latency_ms_p95": 218,
+        "accuracy_pct": 92,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "CS-AC-01",
+    "name": "rewards.py",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.09,
+        "latency_ms_p95": 400,
+        "accuracy_pct": 94,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 320,
+        "accuracy_pct": 97,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.2,
+        "latency_ms_p95": 240,
+        "accuracy_pct": 99,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "CS-AC-02",
+    "name": "account_update.py",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.13,
+        "latency_ms_p95": 437,
+        "accuracy_pct": 83,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.18,
+        "latency_ms_p95": 350,
+        "accuracy_pct": 86,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 262,
+        "accuracy_pct": 88,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "CS-AC-03",
+    "name": "subscription.py",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "extend",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.17,
+        "latency_ms_p95": 474,
+        "accuracy_pct": 90,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.24,
+        "latency_ms_p95": 379,
+        "accuracy_pct": 93,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.37,
+        "latency_ms_p95": 284,
+        "accuracy_pct": 95,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  },
+  {
+    "asset_id": "CS-AC-04",
+    "name": "credit.py",
+    "domain": "account",
+    "domain_label": "Account & Loyalty",
+    "gold_decision": "build",
+    "budget_cap_cost_per_run_usd": 0.5,
+    "options": [
+      {
+        "option": "reuse",
+        "label": "Reuse shared component",
+        "cost_per_run_usd": 0.21,
+        "latency_ms_p95": 511,
+        "accuracy_pct": 79,
+        "within_budget": true
+      },
+      {
+        "option": "extend",
+        "label": "Extend shared component",
+        "cost_per_run_usd": 0.29,
+        "latency_ms_p95": 409,
+        "accuracy_pct": 82,
+        "within_budget": true
+      },
+      {
+        "option": "build",
+        "label": "Build bespoke",
+        "cost_per_run_usd": 0.46,
+        "latency_ms_p95": 307,
+        "accuracy_pct": 84,
+        "within_budget": true
+      }
+    ],
+    "frontier": [
+      "reuse",
+      "extend",
+      "build"
+    ]
+  }
+]

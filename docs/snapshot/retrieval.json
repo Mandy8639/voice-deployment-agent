@@ -1,0 +1,17 @@
+{
+  "cases": 12,
+  "strategies": {
+    "keyword": {
+      "recall@5": 0.6667,
+      "recall@10": 0.6667
+    },
+    "vector": {
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    "hybrid": {
+      "recall@5": 0.6667,
+      "recall@10": 0.6667
+    }
+  }
+}

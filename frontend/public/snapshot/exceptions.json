@@ -1,0 +1,416 @@
+[
+  {
+    "asset_id": "RN-SU-01",
+    "name": "order status lookup \u2014 capability note",
+    "reason": "accuracy 83% below the 90% threshold for support",
+    "accuracy_pct": 83,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Maya Chen"
+  },
+  {
+    "asset_id": "RN-SU-04",
+    "name": "damaged item report \u2014 capability note",
+    "reason": "accuracy 84% below the 90% threshold for support",
+    "accuracy_pct": 84,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Maya Chen"
+  },
+  {
+    "asset_id": "RN-SU-07",
+    "name": "delivery delay complaint \u2014 capability note",
+    "reason": "accuracy 84% below the 90% threshold for support",
+    "accuracy_pct": 84,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Maya Chen"
+  },
+  {
+    "asset_id": "RN-SU-09",
+    "name": "product fault report \u2014 capability note",
+    "reason": "accuracy 85% below the 90% threshold for support",
+    "accuracy_pct": 85,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Maya Chen"
+  },
+  {
+    "asset_id": "SH-SU-02",
+    "name": "returns daily summary",
+    "reason": "accuracy 86% below the 90% threshold for support",
+    "accuracy_pct": 86,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Maya Chen"
+  },
+  {
+    "asset_id": "SH-SU-04",
+    "name": "payment queries daily summary",
+    "reason": "accuracy 82% below the 90% threshold for support",
+    "accuracy_pct": 82,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Maya Chen"
+  },
+  {
+    "asset_id": "SH-SU-05",
+    "name": "cancellations daily summary",
+    "reason": "accuracy 86% below the 90% threshold for support",
+    "accuracy_pct": 86,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Maya Chen"
+  },
+  {
+    "asset_id": "SH-SU-07",
+    "name": "complaints daily summary",
+    "reason": "accuracy 87% below the 90% threshold for support",
+    "accuracy_pct": 87,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Maya Chen"
+  },
+  {
+    "asset_id": "MN-SU-02",
+    "name": "Returns without the bottleneck",
+    "reason": "accuracy 81% below the 90% threshold for support",
+    "accuracy_pct": 81,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Maya Chen"
+  },
+  {
+    "asset_id": "MN-SU-03",
+    "name": "Warranty triage with sparse data",
+    "reason": "accuracy 88% below the 90% threshold for support",
+    "accuracy_pct": 88,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Maya Chen"
+  },
+  {
+    "asset_id": "MN-SU-05",
+    "name": "Cancellations customers trust",
+    "reason": "accuracy 84% below the 90% threshold for support",
+    "accuracy_pct": 84,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Maya Chen"
+  },
+  {
+    "asset_id": "CS-SU-01",
+    "name": "order_status.py",
+    "reason": "accuracy 88% below the 90% threshold for support",
+    "accuracy_pct": 88,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Maya Chen"
+  },
+  {
+    "asset_id": "CS-SU-03",
+    "name": "warranty.py",
+    "reason": "accuracy 89% below the 90% threshold for support",
+    "accuracy_pct": 89,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Maya Chen"
+  },
+  {
+    "asset_id": "RN-SA-01",
+    "name": "product advice calls \u2014 capability note",
+    "reason": "accuracy 83% below the 88% threshold for sales",
+    "accuracy_pct": 83,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Daniel Okafor"
+  },
+  {
+    "asset_id": "RN-SA-04",
+    "name": "bulk order enquiry \u2014 capability note",
+    "reason": "accuracy 86% below the 88% threshold for sales",
+    "accuracy_pct": 86,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Daniel Okafor"
+  },
+  {
+    "asset_id": "RN-SA-06",
+    "name": "product stock check \u2014 capability note",
+    "reason": "accuracy 79% below the 88% threshold for sales",
+    "accuracy_pct": 79,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Daniel Okafor"
+  },
+  {
+    "asset_id": "RN-SA-09",
+    "name": "trade program enquiry \u2014 capability note",
+    "reason": "accuracy 85% below the 88% threshold for sales",
+    "accuracy_pct": 85,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Daniel Okafor"
+  },
+  {
+    "asset_id": "SH-SA-01",
+    "name": "product guidance daily summary",
+    "reason": "accuracy 81% below the 88% threshold for sales",
+    "accuracy_pct": 81,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Daniel Okafor"
+  },
+  {
+    "asset_id": "SH-SA-04",
+    "name": "bulk orders daily summary",
+    "reason": "accuracy 84% below the 88% threshold for sales",
+    "accuracy_pct": 84,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Daniel Okafor"
+  },
+  {
+    "asset_id": "SH-SA-07",
+    "name": "events daily summary",
+    "reason": "accuracy 87% below the 88% threshold for sales",
+    "accuracy_pct": 87,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Daniel Okafor"
+  },
+  {
+    "asset_id": "MN-SA-02",
+    "name": "Consultations without the bottleneck",
+    "reason": "accuracy 83% below the 88% threshold for sales",
+    "accuracy_pct": 83,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Daniel Okafor"
+  },
+  {
+    "asset_id": "MN-SA-05",
+    "name": "Availability with sparse data",
+    "reason": "accuracy 86% below the 88% threshold for sales",
+    "accuracy_pct": 86,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Daniel Okafor"
+  },
+  {
+    "asset_id": "CS-SA-02",
+    "name": "booking.py",
+    "reason": "accuracy 82% below the 88% threshold for sales",
+    "accuracy_pct": 82,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Daniel Okafor"
+  },
+  {
+    "asset_id": "RN-DE-03",
+    "name": "installation booking \u2014 capability note",
+    "reason": "accuracy 81% below the 85% threshold for delivery",
+    "accuracy_pct": 81,
+    "accuracy_threshold": 85,
+    "stage": "deployed",
+    "owner": "Sofia Ramirez"
+  },
+  {
+    "asset_id": "RN-DE-06",
+    "name": "missed delivery rebooking \u2014 capability note",
+    "reason": "accuracy 84% below the 85% threshold for delivery",
+    "accuracy_pct": 84,
+    "accuracy_threshold": 85,
+    "stage": "deployed",
+    "owner": "Sofia Ramirez"
+  },
+  {
+    "asset_id": "SH-DE-01",
+    "name": "deliveries daily summary",
+    "reason": "accuracy 80% below the 85% threshold for delivery",
+    "accuracy_pct": 80,
+    "accuracy_threshold": 85,
+    "stage": "deployed",
+    "owner": "Sofia Ramirez"
+  },
+  {
+    "asset_id": "SH-DE-06",
+    "name": "rebookings daily summary",
+    "reason": "accuracy 82% below the 85% threshold for delivery",
+    "accuracy_pct": 82,
+    "accuracy_threshold": 85,
+    "stage": "deployed",
+    "owner": "Sofia Ramirez"
+  },
+  {
+    "asset_id": "MN-DE-02",
+    "name": "Tracking that routes itself",
+    "reason": "accuracy 82% below the 85% threshold for delivery",
+    "accuracy_pct": 82,
+    "accuracy_threshold": 85,
+    "stage": "deployed",
+    "owner": "Sofia Ramirez"
+  },
+  {
+    "asset_id": "MN-DE-04",
+    "name": "Exceptions: early warning signals",
+    "reason": "accuracy 83% below the 85% threshold for delivery",
+    "accuracy_pct": 83,
+    "accuracy_threshold": 85,
+    "stage": "deployed",
+    "owner": "Sofia Ramirez"
+  },
+  {
+    "asset_id": "CS-DE-02",
+    "name": "track_delivery.py",
+    "reason": "accuracy 84% below the 85% threshold for delivery",
+    "accuracy_pct": 84,
+    "accuracy_threshold": 85,
+    "stage": "deployed",
+    "owner": "Sofia Ramirez"
+  },
+  {
+    "asset_id": "RN-AC-01",
+    "name": "loyalty points balance \u2014 capability note",
+    "reason": "accuracy 84% below the 92% threshold for account",
+    "accuracy_pct": 84,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Ethan Park"
+  },
+  {
+    "asset_id": "RN-AC-03",
+    "name": "subscription management \u2014 capability note",
+    "reason": "accuracy 83% below the 92% threshold for account",
+    "accuracy_pct": 83,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Ethan Park"
+  },
+  {
+    "asset_id": "RN-AC-04",
+    "name": "store credit balance \u2014 capability note",
+    "reason": "accuracy 90% below the 92% threshold for account",
+    "accuracy_pct": 90,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Ethan Park"
+  },
+  {
+    "asset_id": "RN-AC-06",
+    "name": "communication preferences \u2014 capability note",
+    "reason": "accuracy 86% below the 92% threshold for account",
+    "accuracy_pct": 86,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Ethan Park"
+  },
+  {
+    "asset_id": "RN-AC-08",
+    "name": "loyalty tier enquiry \u2014 capability note",
+    "reason": "accuracy 79% below the 92% threshold for account",
+    "accuracy_pct": 79,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Ethan Park"
+  },
+  {
+    "asset_id": "RN-AC-09",
+    "name": "email address change \u2014 capability note",
+    "reason": "accuracy 86% below the 92% threshold for account",
+    "accuracy_pct": 86,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Ethan Park"
+  },
+  {
+    "asset_id": "SH-AC-01",
+    "name": "rewards daily summary",
+    "reason": "accuracy 85% below the 92% threshold for account",
+    "accuracy_pct": 85,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Ethan Park"
+  },
+  {
+    "asset_id": "SH-AC-03",
+    "name": "subscriptions daily summary",
+    "reason": "accuracy 81% below the 92% threshold for account",
+    "accuracy_pct": 81,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Ethan Park"
+  },
+  {
+    "asset_id": "SH-AC-04",
+    "name": "credit daily summary",
+    "reason": "accuracy 88% below the 92% threshold for account",
+    "accuracy_pct": 88,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Ethan Park"
+  },
+  {
+    "asset_id": "SH-AC-06",
+    "name": "preferences daily summary",
+    "reason": "accuracy 84% below the 92% threshold for account",
+    "accuracy_pct": 84,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Ethan Park"
+  },
+  {
+    "asset_id": "SH-AC-07",
+    "name": "tiers daily summary",
+    "reason": "accuracy 88% below the 92% threshold for account",
+    "accuracy_pct": 88,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Ethan Park"
+  },
+  {
+    "asset_id": "MN-AC-02",
+    "name": "Subscriptions that stay in sync",
+    "reason": "accuracy 87% below the 92% threshold for account",
+    "accuracy_pct": 87,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Ethan Park"
+  },
+  {
+    "asset_id": "MN-AC-04",
+    "name": "Tiers: early warning signals",
+    "reason": "accuracy 83% below the 92% threshold for account",
+    "accuracy_pct": 83,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Ethan Park"
+  },
+  {
+    "asset_id": "MN-AC-05",
+    "name": "Preferences under control",
+    "reason": "accuracy 90% below the 92% threshold for account",
+    "accuracy_pct": 90,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Ethan Park"
+  },
+  {
+    "asset_id": "CS-AC-02",
+    "name": "account_update.py",
+    "reason": "accuracy 86% below the 92% threshold for account",
+    "accuracy_pct": 86,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Ethan Park"
+  },
+  {
+    "asset_id": "CS-AC-04",
+    "name": "credit.py",
+    "reason": "accuracy 84% below the 92% threshold for account",
+    "accuracy_pct": 84,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Ethan Park"
+  }
+]

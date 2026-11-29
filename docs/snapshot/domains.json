@@ -1,0 +1,42 @@
+[
+  {
+    "domain_id": "support",
+    "name": "Support & Service",
+    "asset_count": 26,
+    "stages": {
+      "deployed": 26
+    },
+    "total_cost_per_day_usd": 1451.07,
+    "open_exceptions": 13
+  },
+  {
+    "domain_id": "sales",
+    "name": "Sales & Consultations",
+    "asset_count": 26,
+    "stages": {
+      "deployed": 26
+    },
+    "total_cost_per_day_usd": 1367.79,
+    "open_exceptions": 10
+  },
+  {
+    "domain_id": "delivery",
+    "name": "Delivery & Installation",
+    "asset_count": 26,
+    "stages": {
+      "deployed": 26
+    },
+    "total_cost_per_day_usd": 1326.33,
+    "open_exceptions": 7
+  },
+  {
+    "domain_id": "account",
+    "name": "Account & Loyalty",
+    "asset_count": 26,
+    "stages": {
+      "deployed": 26
+    },
+    "total_cost_per_day_usd": 1533.91,
+    "open_exceptions": 16
+  }
+]

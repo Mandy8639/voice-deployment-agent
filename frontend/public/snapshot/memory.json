@@ -1,0 +1,372 @@
+{
+  "summary": {
+    "requesters": 4,
+    "notes": 48,
+    "wiki_entries": 37,
+    "dreams": 33
+  },
+  "wiki": [
+    {
+      "domain": "account",
+      "topic": "balance",
+      "note_count": 2,
+      "sources": [
+        "EF-008",
+        "EF-030"
+      ]
+    },
+    {
+      "domain": "account",
+      "topic": "credit",
+      "note_count": 2,
+      "sources": [
+        "EF-008",
+        "EF-030"
+      ]
+    },
+    {
+      "domain": "account",
+      "topic": "enquiry",
+      "note_count": 2,
+      "sources": [
+        "EF-014",
+        "EF-042"
+      ]
+    },
+    {
+      "domain": "account",
+      "topic": "lookup",
+      "note_count": 2,
+      "sources": [
+        "EF-007",
+        "EF-020"
+      ]
+    },
+    {
+      "domain": "account",
+      "topic": "loyalty",
+      "note_count": 2,
+      "sources": [
+        "EF-014",
+        "EF-042"
+      ]
+    },
+    {
+      "domain": "account",
+      "topic": "order",
+      "note_count": 2,
+      "sources": [
+        "EF-007",
+        "EF-020"
+      ]
+    },
+    {
+      "domain": "account",
+      "topic": "store",
+      "note_count": 2,
+      "sources": [
+        "EF-008",
+        "EF-030"
+      ]
+    },
+    {
+      "domain": "account",
+      "topic": "tier",
+      "note_count": 2,
+      "sources": [
+        "EF-014",
+        "EF-042"
+      ]
+    },
+    {
+      "domain": "delivery",
+      "topic": "booking",
+      "note_count": 2,
+      "sources": [
+        "EF-006",
+        "EF-036"
+      ]
+    },
+    {
+      "domain": "delivery",
+      "topic": "delivery",
+      "note_count": 3,
+      "sources": [
+        "EF-005",
+        "EF-011",
+        "EF-029"
+      ]
+    },
+    {
+      "domain": "sales",
+      "topic": "availability",
+      "note_count": 2,
+      "sources": [
+        "EF-032",
+        "EF-034"
+      ]
+    },
+    {
+      "domain": "sales",
+      "topic": "balance",
+      "note_count": 5,
+      "sources": [
+        "EF-003",
+        "EF-028",
+        "EF-040",
+        "EF-044",
+        "EF-047"
+      ]
+    },
+    {
+      "domain": "sales",
+      "topic": "booking",
+      "note_count": 3,
+      "sources": [
+        "EF-022",
+        "EF-024",
+        "EF-026"
+      ]
+    },
+    {
+      "domain": "sales",
+      "topic": "card",
+      "note_count": 5,
+      "sources": [
+        "EF-003",
+        "EF-028",
+        "EF-040",
+        "EF-044",
+        "EF-047"
+      ]
+    },
+    {
+      "domain": "sales",
+      "topic": "check",
+      "note_count": 7,
+      "sources": [
+        "EF-003",
+        "EF-028",
+        "EF-032",
+        "EF-034",
+        "EF-040",
+        "EF-044",
+        "EF-047"
+      ]
+    },
+    {
+      "domain": "sales",
+      "topic": "consultation",
+      "note_count": 3,
+      "sources": [
+        "EF-022",
+        "EF-024",
+        "EF-026"
+      ]
+    },
+    {
+      "domain": "sales",
+      "topic": "design",
+      "note_count": 3,
+      "sources": [
+        "EF-022",
+        "EF-024",
+        "EF-026"
+      ]
+    },
+    {
+      "domain": "sales",
+      "topic": "gift",
+      "note_count": 5,
+      "sources": [
+        "EF-003",
+        "EF-028",
+        "EF-040",
+        "EF-044",
+        "EF-047"
+      ]
+    },
+    {
+      "domain": "sales",
+      "topic": "match",
+      "note_count": 2,
+      "sources": [
+        "EF-013",
+        "EF-016"
+      ]
+    },
+    {
+      "domain": "sales",
+      "topic": "method",
+      "note_count": 2,
+      "sources": [
+        "EF-022",
+        "EF-026"
+      ]
+    },
+    {
+      "domain": "sales",
+      "topic": "price",
+      "note_count": 2,
+      "sources": [
+        "EF-013",
+        "EF-016"
+      ]
+    },
+    {
+      "domain": "sales",
+      "topic": "product",
+      "note_count": 2,
+      "sources": [
+        "EF-032",
+        "EF-034"
+      ]
+    },
+    {
+      "domain": "sales",
+      "topic": "reading",
+      "note_count": 2,
+      "sources": [
+        "EF-013",
+        "EF-016"
+      ]
+    },
+    {
+      "domain": "sales",
+      "topic": "request",
+      "note_count": 2,
+      "sources": [
+        "EF-013",
+        "EF-016"
+      ]
+    },
+    {
+      "domain": "support",
+      "topic": "cancellation",
+      "note_count": 2,
+      "sources": [
+        "EF-031",
+        "EF-037"
+      ]
+    },
+    {
+      "domain": "support",
+      "topic": "check",
+      "note_count": 2,
+      "sources": [
+        "EF-017",
+        "EF-048"
+      ]
+    },
+    {
+      "domain": "support",
+      "topic": "complaint",
+      "note_count": 2,
+      "sources": [
+        "EF-033",
+        "EF-043"
+      ]
+    },
+    {
+      "domain": "support",
+      "topic": "damaged",
+      "note_count": 4,
+      "sources": [
+        "EF-021",
+        "EF-023",
+        "EF-025",
+        "EF-035"
+      ]
+    },
+    {
+      "domain": "support",
+      "topic": "delay",
+      "note_count": 2,
+      "sources": [
+        "EF-033",
+        "EF-043"
+      ]
+    },
+    {
+      "domain": "support",
+      "topic": "delivery",
+      "note_count": 2,
+      "sources": [
+        "EF-033",
+        "EF-043"
+      ]
+    },
+    {
+      "domain": "support",
+      "topic": "flow",
+      "note_count": 2,
+      "sources": [
+        "EF-002",
+        "EF-021"
+      ]
+    },
+    {
+      "domain": "support",
+      "topic": "item",
+      "note_count": 4,
+      "sources": [
+        "EF-021",
+        "EF-023",
+        "EF-025",
+        "EF-035"
+      ]
+    },
+    {
+      "domain": "support",
+      "topic": "lookup",
+      "note_count": 2,
+      "sources": [
+        "EF-001",
+        "EF-039"
+      ]
+    },
+    {
+      "domain": "support",
+      "topic": "order",
+      "note_count": 4,
+      "sources": [
+        "EF-001",
+        "EF-031",
+        "EF-037",
+        "EF-039"
+      ]
+    },
+    {
+      "domain": "support",
+      "topic": "reading",
+      "note_count": 4,
+      "sources": [
+        "EF-025",
+        "EF-033",
+        "EF-037",
+        "EF-043"
+      ]
+    },
+    {
+      "domain": "support",
+      "topic": "report",
+      "note_count": 4,
+      "sources": [
+        "EF-021",
+        "EF-023",
+        "EF-025",
+        "EF-035"
+      ]
+    },
+    {
+      "domain": "support",
+      "topic": "status",
+      "note_count": 3,
+      "sources": [
+        "EF-001",
+        "EF-039",
+        "EF-048"
+      ]
+    }
+  ]
+}
